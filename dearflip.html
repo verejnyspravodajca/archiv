@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="sk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Flipbook</title>
+  <link href="https://jsdelivr.net" rel="stylesheet" type="text/css">
+  <link href="https://jsdelivr.net" rel="stylesheet" type="text/css">
+  <style>
+    body, html { margin: 0; padding: 0; height: 100%; overflow: hidden; background-color: #f4f4f4; }
+    #flipbook_container { width: 100%; height: 100vh; }
+  </style>
+</head>
+<body>
+  <div id="flipbook_container"></div>
+
+  <script src="https://jquery.com"></script>
+  <script src="https://jsdelivr.net"></script>
+  <script>
+    const urlParams = new URLSearchParams(window.location.search);
+    const pdfFile = urlParams.get('pdf') || 'I.VS2026_01_FINALL_Optimized.pdf';
+    jQuery(document).ready(function () {
+      $("#flipbook_container").flipBook(pdfFile, {
+        height: '100%'
+      });
+    });
+  </script>
+</body>
+</html>
