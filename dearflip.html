@@ -9,9 +9,9 @@
     #flipbook_container { width: 100%; height: 100vh; }
   </style>
   <script>
-    const base = "https://" + "cdn.jsdelivr.net/npm/@dearhive/dearflip-jquery-flipbook@1.7.3/dflip/";
-    document.write('<link rel="stylesheet" href="' + base + 'css/dflip.min.css">');
-    document.write('<link rel="stylesheet" href="' + base + 'css/themify-icons.min.css">');
+    var dFlipLocation = "https://" + "cdn.jsdelivr.net/npm/@dearhive/dearflip-jquery-flipbook@1.7.3/dflip/";
+    document.write('<link rel="stylesheet" href="' + dFlipLocation + 'css/dflip.min.css">');
+    document.write('<link rel="stylesheet" href="' + dFlipLocation + 'css/themify-icons.min.css">');
   </script>
 </head>
 <body>
@@ -19,7 +19,7 @@
 
   <script>
     const jq = "https://" + "cdn.jsdelivr.net/npm/jquery@3.7.1/dist/jquery.min.js";
-    const df = "https://" + "cdn.jsdelivr.net/npm/@dearhive/dearflip-jquery-flipbook@1.7.3/dflip/js/dflip.min.js";
+    const df = dFlipLocation + "js/dflip.min.js";
     document.write('<script src="' + jq + '"><\/script>');
     document.write('<script src="' + df + '"><\/script>');
   </script>
