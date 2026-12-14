@@ -4,26 +4,33 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Flipbook</title>
-  <link href="https://jsdelivr.net" rel="stylesheet" type="text/css">
-  <link href="https://jsdelivr.net" rel="stylesheet" type="text/css">
   <style>
     body, html { margin: 0; padding: 0; height: 100%; overflow: hidden; background-color: #f4f4f4; }
     #flipbook_container { width: 100%; height: 100vh; }
   </style>
+  <script>
+    const base = "https://" + "cdn.jsdelivr.net/npm/@dearhive/dearflip-jquery-flipbook@1.7.3/dflip/";
+    document.write('<link rel="stylesheet" href="' + base + 'css/dflip.min.css">');
+    document.write('<link rel="stylesheet" href="' + base + 'css/themify-icons.min.css">');
+  </script>
 </head>
 <body>
   <div id="flipbook_container"></div>
 
-  <script src="https://jquery.com"></script>
-  <script src="https://jsdelivr.net"></script>
   <script>
-    const urlParams = new URLSearchParams(window.location.search);
-    const pdfFile = urlParams.get('pdf') || 'I.VS2026_01_FINALL_Optimized.pdf';
-    jQuery(document).ready(function () {
-      $("#flipbook_container").flipBook(pdfFile, {
+    const jq = "https://" + "https://jquery.com";
+    const df = "https://" + "cdn.jsdelivr.net/npm/@dearhive/dearflip-jquery-flipbook@1.7.3/dflip/js/dflip.min.js";
+    document.write('<script src="' + jq + '"><\/script>');
+    document.write('<script src="' + df + '"><\/script>');
+  </script>
+  <script>
+    window.onload = function () {
+      const urlParams = new URLSearchParams(window.location.search);
+      const pdfFile = urlParams.get('pdf') || 'I.VS2026_01_FINALL_Optimized.pdf';
+      jQuery("#flipbook_container").flipBook(pdfFile, {
         height: '100%'
       });
-    });
+    };
   </script>
 </body>
 </html>
